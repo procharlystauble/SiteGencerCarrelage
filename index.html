@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gencer Carrelage | Artisan Carreleur de Confiance à Strasbourg</title>
+    <meta name="description" content="Artisan carreleur à Strasbourg (67200). Gencer Carrelage assure la pose de carrelage intérieur et extérieur, faïence et terrasses. Devis gratuit !">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0f172a', // slate-900
+                            light: '#f8fafc', // slate-50
+                            accent: '#f59e0b', // amber-500
+                            accentHover: '#d97706', // amber-600
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-heading { font-family: 'Poppins', sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.75)), url('https://loremflickr.com/1920/1080/tiling');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="bg-brand-light text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <!-- Sticky Header -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm border-b border-slate-100 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="w-10 h-10 rounded-lg bg-brand-accent flex items-center justify-center text-white shadow-md">
+                        <i class="fa-solid fa-layer-group text-xl"></i>
+                    </div>
+                    <span class="font-heading font-bold text-2xl text-brand-dark tracking-tight">Gencer <span class="text-brand-accent">Carrelage</span></span>
+                </div>
+                
+                <!-- CTA & Contact Desktop -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <div class="flex flex-col text-right">
+                        <span class="text-xs text-slate-500 font-medium uppercase tracking-wider">Intervention rapide</span>
+                        <a href="tel:0665049695" class="font-heading font-semibold text-lg hover:text-brand-accent transition-colors text-brand-dark">
+                            06 65 04 96 95
+                        </a>
+                    </div>
+                    <a href="tel:0665049695" class="bg-gradient-to-r from-brand-accent to-brand-accentHover text-white px-6 py-3 rounded-xl font-semibold shadow-lg shadow-brand-accent/30 hover:shadow-xl hover:-translate-y-0.5 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-phone-volume animate-pulse"></i>
+                        Appeler l'artisan
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <a href="tel:0665049695" class="w-12 h-12 bg-brand-accent text-white rounded-full flex items-center justify-center shadow-lg hover:bg-brand-accentHover transition-colors">
+                        <i class="fa-solid fa-phone text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative hero-bg pt-32 pb-20 lg:pt-48 lg:pb-32 flex items-center min-h-[90vh]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-brand-light mb-6">
+                    <span class="flex h-2 w-2 relative">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-accent opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-accent"></span>
+                    </span>
+                    <span class="text-sm font-medium tracking-wide text-white">Artisan expert noté 5/5 sur Google</span>
+                </div>
+                
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-bold text-white leading-tight mb-6">
+                    Votre Artisan Carreleur d'Excellence à <span class="text-brand-accent border-b-4 border-brand-accent pb-1">Strasbourg</span>
+                </h1>
+                
+                <p class="text-lg sm:text-xl text-slate-300 mb-8 font-light leading-relaxed max-w-2xl">
+                    Un carrelage mal posé peut ruiner l'esthétique de votre maison. Avec <strong class="text-white font-semibold">Gencer Carrelage</strong>, profitez d'une pose parfaite, d'un chantier propre et d'un respect strict des délais pour tous vos projets intérieurs et terrasses.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="tel:0665049695" class="bg-gradient-to-r from-brand-accent to-brand-accentHover text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-brand-accent/20 hover:shadow-2xl hover:-translate-y-1 transition-all text-center flex items-center justify-center gap-3">
+                        <i class="fa-solid fa-calendar-check text-xl"></i>
+                        Demander un devis gratuit
+                    </a>
+                    <a href="#services" class="px-8 py-4 rounded-xl font-bold text-white border-2 border-white/30 hover:bg-white/10 transition-all text-center flex items-center justify-center gap-3">
+                        Découvrir nos services
+                    </a>
+                </div>
+
+                <div class="mt-10 flex items-center gap-4 text-sm text-slate-300 font-medium">
+                    <div class="flex -space-x-2">
+                        <div class="w-10 h-10 rounded-full border-2 border-slate-800 bg-slate-700 flex items-center justify-center"><i class="fa-solid fa-user text-white text-xs"></i></div>
+                        <div class="w-10 h-10 rounded-full border-2 border-slate-800 bg-slate-600 flex items-center justify-center"><i class="fa-solid fa-user text-white text-xs"></i></div>
+                        <div class="w-10 h-10 rounded-full border-2 border-slate-800 bg-slate-500 flex items-center justify-center"><i class="fa-solid fa-user text-white text-xs"></i></div>
+                    </div>
+                    <p>Recommandé par nos clients à Strasbourg et environs</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom wave -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none z-0">
+            <svg class="relative block w-full h-12 lg:h-20" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118,130.9,122.9,200.7,112.55,242.4,106.37,282.88,88.74,321.39,56.44Z" class="fill-brand-light"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- PAS Copywriting Section (Problem, Agitation, Solution) -->
+    <section class="py-16 bg-brand-light">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-heading font-bold text-brand-dark mb-6">Ne laissez pas vos travaux de revêtement au hasard</h2>
+            <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                Carreaux mal alignés, joints qui se fissurent, retards de chantier interminables... Les travaux de rénovation peuvent vite devenir une source de stress. <br><br>
+                Chez <strong class="text-brand-dark">Gencer Carrelage</strong>, nous comprenons que votre maison est précieuse. Forts de notre expérience à Strasbourg, nous apportons une attention maniaque aux détails. Nos engagements ? Une pose dans les règles de l'art, des finitions impeccables et un chantier livré <span class="underline decoration-brand-accent decoration-2 underline-offset-4">exactement quand nous l'avons promis</span>.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-brand-accent font-bold tracking-wider uppercase text-sm">Expertise technique</span>
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-dark mt-2 mb-4">Nos Services de Revêtement</h2>
+                <div class="w-24 h-1 bg-brand-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-2xl shadow-lg border border-slate-100 overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://loremflickr.com/800/600/tiles" alt="Pose de carrelage intérieur" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 to-transparent"></div>
+                        <h3 class="absolute bottom-4 left-6 text-2xl font-heading font-bold text-white">Carrelage Intérieur</h3>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            Sublimez vos sols et murs avec une pose parfaite. Du grand format aux motifs complexes, nous garantissons un alignement irréprochable pour votre salon, cuisine ou couloir.
+                        </p>
+                        <ul class="space-y-2 mb-8 text-sm text-slate-700">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Pose droite, diagonale, décalée</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Carrelage grand format</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Préparation des supports</li>
+                        </ul>
+                        <a href="tel:0665049695" class="block w-full text-center bg-slate-100 hover:bg-brand-accent hover:text-white text-brand-dark font-semibold py-3 rounded-xl transition-colors">
+                            Parlons de votre projet
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-2xl shadow-lg border border-slate-100 overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group relative">
+                    <div class="absolute top-4 right-4 z-10 bg-brand-accent text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">
+                        Très demandé
+                    </div>
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://loremflickr.com/800/600/terrace" alt="Pose de terrasse extérieure" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 to-transparent"></div>
+                        <h3 class="absolute bottom-4 left-6 text-2xl font-heading font-bold text-white">Aménagement de Terrasse</h3>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            Profitez des beaux jours avec une terrasse durable et esthétique. Pose sur plots ou collée, nous concevons votre espace extérieur pour résister aux intempéries.
+                        </p>
+                        <ul class="space-y-2 mb-8 text-sm text-slate-700">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Dalles sur plots</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Étanchéité et écoulement</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Finitions premium</li>
+                        </ul>
+                        <a href="tel:0665049695" class="block w-full text-center bg-slate-100 hover:bg-brand-accent hover:text-white text-brand-dark font-semibold py-3 rounded-xl transition-colors">
+                            Devis terrasse gratuit
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-2xl shadow-lg border border-slate-100 overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 group">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://loremflickr.com/800/600/bathroom" alt="Rénovation salle de bain et faïence" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 to-transparent"></div>
+                        <h3 class="absolute bottom-4 left-6 text-2xl font-heading font-bold text-white">Faïence & Salles de bain</h3>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            Rénovez vos pièces d'eau avec élégance. De la mosaïque à la douche à l'italienne, nous réalisons des poses murales minutieuses qui allient design et hygiène.
+                        </p>
+                        <ul class="space-y-2 mb-8 text-sm text-slate-700">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Douche à l'italienne</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Pose de crédence</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Joints hydrofuges parfaits</li>
+                        </ul>
+                        <a href="tel:0665049695" class="block w-full text-center bg-slate-100 hover:bg-brand-accent hover:text-white text-brand-dark font-semibold py-3 rounded-xl transition-colors">
+                            Rénover mon intérieur
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-brand-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold mb-6">Pourquoi choisir <span class="text-brand-accent">Gencer Carrelage</span> ?</h2>
+                    <p class="text-slate-300 text-lg mb-8 leading-relaxed">
+                        Notre réputation s'est construite sur la satisfaction de nos clients. Nous ne faisons aucun compromis sur la qualité des matériaux et le sérieux de la pose.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent border border-brand-accent/30">
+                                <i class="fa-solid fa-medal text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-xl mb-1">Qualité Remarquable</h4>
+                                <p class="text-slate-400">Un travail méticuleux et des finitions extrêmement propres, reconnues par tous nos clients.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent border border-brand-accent/30">
+                                <i class="fa-solid fa-clock text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-xl mb-1">Respect strict des délais</h4>
+                                <p class="text-slate-400">Nous savons que votre temps est précieux. Nos plannings sont tenus, sans mauvaise surprise.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent border border-brand-accent/30">
+                                <i class="fa-solid fa-ear-listen text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-xl mb-1">À votre écoute</h4>
+                                <p class="text-slate-400">Des conseils personnalisés et une prise en compte réelle de vos souhaits pour un résultat sur-mesure.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent border border-brand-accent/30">
+                                <i class="fa-solid fa-file-invoice-dollar text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-xl mb-1">Devis transparent et gratuit</h4>
+                                <p class="text-slate-400">Une tarification claire dès le départ, pour que vous puissiez budgétiser en toute sérénité.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <img src="https://loremflickr.com/800/800/tiler" alt="Artisan carreleur au travail" class="rounded-2xl shadow-2xl object-cover relative z-10 border-4 border-slate-800">
+                    <div class="absolute -bottom-8 -left-8 bg-white text-brand-dark p-6 rounded-2xl shadow-xl z-20 hidden md:block border border-slate-100">
+                        <div class="flex items-center gap-4 mb-2">
+                            <div class="text-4xl font-black text-brand-accent">5.0</div>
+                            <div class="flex text-brand-accent text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="font-semibold text-sm">Avis vérifiés sur Google Maps</p>
+                    </div>
+                    <!-- Decorative blob -->
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-brand-accent/20 blur-3xl rounded-full z-0"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-20 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-brand-accent font-bold tracking-wider uppercase text-sm">Témoignages</span>
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-dark mt-2 mb-4">Ils nous ont fait confiance</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Découvrez ce que nos clients de Strasbourg et ses environs pensent de nos prestations de carrelage.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-4xl text-slate-100"></i>
+                    <div class="flex items-center gap-1 text-brand-accent mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 italic mb-6 relative z-10 min-h-[100px]">
+                        "Très professionnel et sociable, personne sincère et pose de carrelage très propre je recommande vivement! Je reviendrais sans hésiter"
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-slate-100 pt-4">
+                        <div class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500 overflow-hidden">
+                            <img src="https://lh3.googleusercontent.com/a-/ALV-UjXkxbJxSai9GwCDIv-OBfRBftpyIq_2M9UHkSXi4tgTP2VBHRFj=s128-c0x00000000-cc-rp-mo-ba2" alt="Lilou Garcia" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-heading font-bold text-brand-dark text-sm">Lilou Garcia</h5>
+                            <span class="text-xs text-slate-500">Client(e) Google</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-4xl text-slate-100"></i>
+                    <div class="flex items-center gap-1 text-brand-accent mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 italic mb-6 relative z-10 min-h-[100px]">
+                        "Monsieur Gencer est quelqu'un de passionné par son métier, qui ne fait rien au hasard. En plus de respecter les délais, il fournit un travail de qualité remarquable. Je recommande vivement"
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-slate-100 pt-4">
+                        <div class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500 overflow-hidden">
+                            <img src="https://lh3.googleusercontent.com/a/ACg8ocLLWotYypE7tOR7XjEOVZfCX_bSBa2eduybCO-8wQPSvglCHfs=s128-c0x00000000-cc-rp-mo" alt="Fayçal Triki" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-heading font-bold text-brand-dark text-sm">Fayçal Triki</h5>
+                            <span class="text-xs text-slate-500">Client(e) Google</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-4xl text-slate-100"></i>
+                    <div class="flex items-center gap-1 text-brand-accent mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 italic mb-6 relative z-10 min-h-[100px]">
+                        "Très professionnel, je suis très content de la pose de ma terrasse. 👍"
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-slate-100 pt-4">
+                        <div class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500 overflow-hidden">
+                            <img src="https://lh3.googleusercontent.com/a/ACg8ocJ_F-BTe03kd0n2Xsm4pvq0ghpjCqIHAJ4LavgNxIyMAWx1Tw=s128-c0x00000000-cc-rp-mo" alt="Yannis Lehmann" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-heading font-bold text-brand-dark text-sm">Yannis Lehmann</h5>
+                            <span class="text-xs text-slate-500">Client(e) Google</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="tel:0665049695" class="inline-flex items-center gap-2 bg-brand-dark text-white px-8 py-4 rounded-xl font-bold hover:bg-slate-800 transition-colors shadow-lg">
+                    Rejoignez nos clients satisfaits <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action final -->
+    <section class="py-16 bg-gradient-to-br from-brand-accent to-brand-accentHover text-white">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-5xl font-heading font-bold mb-6">Prêt à donner vie à votre projet ?</h2>
+            <p class="text-xl text-white/90 mb-10 max-w-2xl mx-auto font-light">
+                Contactez-nous dès aujourd'hui pour planifier une visite technique gratuite. Nous vous conseillerons sur les meilleurs choix pour votre sol ou votre terrasse.
+            </p>
+            <a href="tel:0665049695" class="inline-flex items-center justify-center gap-3 bg-brand-dark text-white text-xl font-bold px-10 py-5 rounded-2xl shadow-2xl hover:bg-slate-800 hover:scale-105 transition-all duration-300">
+                <i class="fa-solid fa-phone fa-shake"></i>
+                06 65 04 96 95
+            </a>
+            <p class="mt-6 text-white/80 text-sm">Du lundi au vendredi de 09:00 à 17:00</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-slate-300 py-16 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                
+                <!-- About -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-lg bg-brand-accent flex items-center justify-center text-white shadow-md">
+                            <i class="fa-solid fa-layer-group text-xl"></i>
+                        </div>
+                        <span class="font-heading font-bold text-2xl text-white">Gencer Carrelage</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-6">
+                        Votre expert carreleur à Strasbourg. Nous transformons vos espaces intérieurs et extérieurs avec passion, précision et un engagement total envers la qualité.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand-accent hover:text-white transition-colors">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand-accent hover:text-white transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-heading text-lg font-semibold text-white mb-6 border-b border-slate-700 pb-2 inline-block">Coordonnées</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex gap-3 items-start">
+                            <i class="fa-solid fa-location-dot mt-1 text-brand-accent"></i>
+                            <span>9 Rue Paul-Éluard,<br>67200 Strasbourg, France</span>
+                        </li>
+                        <li class="flex gap-3 items-center">
+                            <i class="fa-solid fa-phone text-brand-accent"></i>
+                            <a href="tel:0665049695" class="hover:text-white transition-colors text-lg font-medium">06 65 04 96 95</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Opening Hours -->
+                <div>
+                    <h4 class="font-heading text-lg font-semibold text-white mb-6 border-b border-slate-700 pb-2 inline-block">Horaires d'ouverture</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex justify-between items-center py-1 border-b border-slate-800">
+                            <span>Lundi</span>
+                            <span>09:00 – 17:00</span>
+                        </li>
+                        <li class="flex justify-between items-center py-1 border-b border-slate-800">
+                            <span>Mardi</span>
+                            <span>09:00 – 17:00</span>
+                        </li>
+                        <li class="flex justify-between items-center py-1 border-b border-slate-800">
+                            <span>Mercredi</span>
+                            <span>09:00 – 17:00</span>
+                        </li>
+                        <li class="flex justify-between items-center py-1 border-b border-slate-800">
+                            <span>Jeudi</span>
+                            <span>09:00 – 17:00</span>
+                        </li>
+                        <li class="flex justify-between items-center py-1 border-b border-slate-800">
+                            <span>Vendredi</span>
+                            <span>09:00 – 17:00</span>
+                        </li>
+                        <li class="flex justify-between items-center py-1 border-b border-slate-800 text-slate-500">
+                            <span>Samedi</span>
+                            <span>Fermé</span>
+                        </li>
+                        <li class="flex justify-between items-center py-1 text-slate-500">
+                            <span>Dimanche</span>
+                            <span>Fermé</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            
+            <div class="mt-12 pt-8 border-t border-slate-800 text-center text-sm text-slate-500 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p>&copy; 2023 Gencer Carrelage. Tous droits réservés.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-white transition-colors">Mentions légales</a>
+                    <a href="#" class="hover:text-white transition-colors">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
